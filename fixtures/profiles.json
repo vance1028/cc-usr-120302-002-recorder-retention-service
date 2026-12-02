@@ -1,0 +1,57 @@
+{
+  "recorder": {
+    "id": "box-72",
+    "capacityKiB": 160,
+    "minimumRollKiB": 40,
+    "chunkKiB": 20,
+    "maxUploadKiBPerWindow": 40
+  },
+  "cases": [
+    {
+      "id": "A17",
+      "anchorMs": 50000,
+      "requested": [
+        30000,
+        65000
+      ],
+      "deadlineMs": 113000
+    },
+    {
+      "id": "A18",
+      "anchorMs": 70000,
+      "requested": [
+        45000,
+        84000
+      ],
+      "deadlineMs": 140000
+    }
+  ],
+  "garage": {
+    "station": "G3",
+    "bookedUntilMs": 141000,
+    "nextSlotMs": 220000,
+    "jobs": [
+      {
+        "id": "power-check",
+        "removesRecorder": false,
+        "requiredRanges": [
+          [
+            48000,
+            62000
+          ]
+        ]
+      },
+      {
+        "id": "box-swap",
+        "removesRecorder": true,
+        "requiredRanges": [
+          [
+            30000,
+            84000
+          ]
+        ],
+        "reviewer": "case-lead"
+      }
+    ]
+  }
+}

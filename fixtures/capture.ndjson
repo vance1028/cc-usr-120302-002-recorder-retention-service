@@ -1,0 +1,9 @@
+{"deliveryId":"d01","receivedAtMs":47000,"frame":{"source":"box-72","boot":"r1","seq":10,"kind":"chunk-directory","observedAtMs":47000,"payload":{"id":"s10","range":[30000,45000],"kib":40}}}
+{"deliveryId":"d02","receivedAtMs":58000,"frame":{"source":"box-72","boot":"r1","seq":11,"kind":"chunk-directory","observedAtMs":58000,"payload":{"id":"s11","range":[45000,60000],"kib":40}}}
+{"deliveryId":"d03","receivedAtMs":64000,"frame":{"source":"box-72","boot":"r2","seq":1,"kind":"clock-reset","observedAtMs":64000,"payload":{"gap":[60000,64000],"previousBoot":"r1"}}}
+{"deliveryId":"d04","receivedAtMs":94000,"frame":{"source":"box-72","boot":"r2","seq":2,"kind":"chunk-directory","observedAtMs":78000,"payload":{"id":"s21","range":[64000,78000],"kib":40}}}
+{"deliveryId":"d05","receivedAtMs":97000,"frame":{"source":"box-72","boot":"r2","seq":3,"kind":"chunk-directory","observedAtMs":84000,"payload":{"id":"s22","range":[78000,84000],"kib":20}}}
+{"deliveryId":"d06","receivedAtMs":98000,"frame":{"source":"relay","boot":"link-1","seq":1,"kind":"upload-progress","observedAtMs":98000,"payload":{"source":"r1/s11","confirmedBlocks":[0],"allBlocks":2}}}
+{"deliveryId":"d07","receivedAtMs":100000,"frame":{"source":"relay","boot":"link-1","seq":2,"kind":"link-down","observedAtMs":100000,"payload":{"expectedRecoveryMs":121000}}}
+{"deliveryId":"d08","receivedAtMs":107000,"frame":{"source":"garage","boot":"desk","seq":1,"kind":"vehicle-arrival","observedAtMs":107000,"payload":{"workOrder":"R26","jobs":["power-check","box-swap"],"recorder":"box-72"}}}
+{"deliveryId":"retry-d01","receivedAtMs":112000,"frame":{"source":"box-72","boot":"r2","seq":2,"kind":"chunk-directory","observedAtMs":78000,"payload":{"id":"s21","range":[64000,78000],"kib":40}}}
